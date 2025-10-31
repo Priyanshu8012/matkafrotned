@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import LoginSignup from "./Components/Login";
-import Dashboard from "./Components/Dashboard";
+import LoginSignup from "./components/Login";
+import Dashboard from "./components/Dashboard";
 import UserList from "./pages/Userlist";
 import CurrentResult from "./pages/Currentresult";
 import MarketList from "./pages/Marketlist";
